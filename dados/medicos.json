@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "nome": "Dra. Sara Rodrigues",
+        "especialidade": "Clínica Geral"
+    },
+    {
+        "id": 2,
+        "nome": "Dr. João Oliveira",
+        "especialidade": "Cardiologia"
+    }
+]
